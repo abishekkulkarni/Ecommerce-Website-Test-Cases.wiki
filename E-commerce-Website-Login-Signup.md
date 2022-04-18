@@ -16,29 +16,54 @@ QA Exit Criteria:
 - All stake holders signed off the E2E test scenarios
 
 **Test Cases – Functional Testing:**
+
 1.To verify Login functionality with valid email id and valid password. 
+
 2.To verify Login functionality with valid email id and invalid password. 
+
 3.To verify Login functionality with invalid email id and valid password.  
+
 4.To verify Login functionality with invalid email id and invalid password. 
+
 5.To verify Login functionality with blank email id and valid password. 
+
 6.To verify Login functionality with a valid email id and a blank password. 
+
 7.To verify Login functionality with a blank email id and a blank password. 
+
 8.To verify Login functionality with a valid phone number and valid password.
+
 9.To verify Login functionality with valid phone numbers and invalid passwords.
+
 10.To verify Login functionality with invalid phone number and valid password.
+
 11.To verify Login functionality with invalid phone numbers and invalid passwords.
+
 12.To verify Login functionality with blank phone number and valid password.
+
 13.To verify the length of the email id and password field.
+
 14.To verify that the error message displays when any field is left blank.
-15. To verify the alignment of each field of the login page.
+
+15.To verify the alignment of each field of the login page.
+
 16.To verify that each mandatory field has an asterisk for validation.
+
 17.To verify that show the password EYE icon on the Password text field.
+
 18.To verify that Welcome message after successful login.
+
 19.To verify that Create Account functionality.
+
 20.To verify that Next button with multiple times click events.
+
 21.To verify that Forgot Password functionality.
+
 22.To verify if the Password text format is encrypted or not.
+
 23.To verify that back button functionality after logging out.
+
 24.To verify that message for entered invalid inputs.
+
 25.To verify that Sign In button with click and Enter key events.
 
