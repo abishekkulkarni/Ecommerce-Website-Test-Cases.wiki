@@ -1,4 +1,5 @@
 **Overview:**
+
 The search functionality in the homepage allows the user to search for a wide range of products sold on the website based on the product requirements of the user. The search functionality allows the user to search for a product based on the keywords of the product, specific product name, type of the product, brand of the product or even a voice search option. 
 
 **Test Strategy:**
