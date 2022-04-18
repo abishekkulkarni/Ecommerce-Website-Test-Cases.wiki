@@ -15,12 +15,20 @@ QA Exit Criteria:
 - All stake holders signed off the E2E test scenarios
 
 **Test Cases – Functional Testing:**
+
 1.To verify that search box is available or not.
+
 2.To verify that the length of the search query is as per specification.
+
 3.To verify that the search result is displayed as per the search query.
+
 4.To verify that the user should be able to search products as per the name, brand name, and brand specification or not.
+
 5.To verify that the search button is working properly or not.
+
 6.To verify that the search text field with alphabets, numbers, and symbols.
+
 7.To verify that the sorting option should be available on the search page or not.
+
 8.To verify that the numbers of search results displayed a page.
 
