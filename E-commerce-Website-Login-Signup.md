@@ -1,7 +1,9 @@
 **Overview:**
+
 Login page is the first step a user faces to access a website/application of any e-commerce page in order to explore, shop and order the items. It is such a common thing of which we can easily imagine the controls. There can be username, password, ‘Sign In/Sign Up’ button, Cancel Button, and Forgot Password link. There can be one more control which is a checkbox named ‘Remember me’ to remember the login details on a particular machine.
 
 **Test Strategy:**
+
 QA Entry Criteria:
 - QA will be creating a test rail for P0 test cases, post execution of which QA will start testing
 - QA will be sharing a Code Drop Template with dev to share details of the feature/web lab etc Link
