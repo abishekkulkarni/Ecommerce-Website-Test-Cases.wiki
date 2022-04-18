@@ -7,6 +7,7 @@ QA Entry Criteria:
 - QA will be sharing a Code Drop Template with dev to share details of the feature/web lab etc Link
 - Unit test report should be shared by DEV with greater than 90% pass percentage
 - Sing-off on test cases by stake holders
+
 QA Exit Criteria:
 - Functional Blockers are resolved and regressed
 - All defects opened should be fixed and closed
